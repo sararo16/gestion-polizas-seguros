@@ -1,0 +1,7 @@
+# Ignorar dependencias de Node
+node_modules/
+
+# Ignorar archivos del sistema y logs
+npm-debug.log*
+.DS_Store
+.env
